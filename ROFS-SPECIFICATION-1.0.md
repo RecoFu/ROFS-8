@@ -1,3 +1,5 @@
+Table of Contents
+
 1. Purpose
 2. Scope
 3. Core Philosophy
