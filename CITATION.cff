@@ -21,7 +21,7 @@ license: Apache-2.0
 
 version: "1.0"
 
-date-released: 2026-07-21
+date-released: 2026-08-8
 
 abstract: >
   ROFS-8 is an open standard proposal for structured reasoning
@@ -30,13 +30,8 @@ abstract: >
   LLMs, and AI agents.
 
 Specification Version
-
 Semantic Version
-
 DOI
-
 Repository
-
 Whitebook
-
 Specification
