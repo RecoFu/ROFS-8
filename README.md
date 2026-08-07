@@ -1,5 +1,3 @@
-README.md
-
 1. Manifesto
 2. Core Axioms
 3. ROFS-8
