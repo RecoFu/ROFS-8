@@ -1,4 +1,4 @@
-ROFS-8 — Layer 2: Topology
+[ROFS-8 — Layer 2: Topology
 Purpose
 Layer 2 defines the topological relationship space among the eight ROFS-8 dimensions.
 It answers one question:
@@ -121,3 +121,4 @@ A topology may vary without changing the semantic responsibility of the dimensio
 Multiple topologies are possible.
 The topology is the structure; operation is its behavior.
 
+](https://github.com/Sovereign-Logic-Systems/ROFS-8)
