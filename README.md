@@ -40,3 +40,5 @@ Define the boundaries first.
 Map the relationships second.
 Validate the operation in reality third.
 
+Provenance: Originally developed under Sovereign Logic Systems. Transferred to Reco Fu for maintenance on 2026-12-18.
+
